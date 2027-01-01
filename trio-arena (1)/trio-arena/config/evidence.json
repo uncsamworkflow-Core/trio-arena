@@ -1,0 +1,387 @@
+{
+ "c-trend": {
+  "note": "Played through this same engine on hourly prices of 10 large coins that still exist today (BTC, ETH, BNB, XRP, ADA, TRX, DOGE, ZEC, BCH, SOL). That choice flatters every result. Assumed: today's fees, slippage by volume, funding of 0.01% every 8 hours paid by longs. The numbers were chosen on the first period; the second was only looked at afterwards.",
+  "rows": [
+   {
+    "period": "Jun 2018 to Dec 2023",
+    "ann": 49.1,
+    "sharpe": 1.28,
+    "dd": -42.1,
+    "n": 397,
+    "R": null,
+    "lo": null,
+    "hi": null
+   },
+   {
+    "period": "Jan 2024 to Dec 2026",
+    "ann": 46.4,
+    "sharpe": 1.2,
+    "dd": -32.6,
+    "n": 242,
+    "R": null,
+    "lo": null,
+    "hi": null
+   }
+  ]
+ },
+ "c-rotation": {
+  "note": "Played through this same engine on hourly prices of 10 large coins that still exist today (BTC, ETH, BNB, XRP, ADA, TRX, DOGE, ZEC, BCH, SOL). That choice flatters every result. Assumed: today's fees, slippage by volume, funding of 0.01% every 8 hours paid by longs. The numbers were chosen on the first period; the second was only looked at afterwards.",
+  "rows": [
+   {
+    "period": "Jun 2018 to Dec 2023",
+    "ann": 92.2,
+    "sharpe": 1.98,
+    "dd": -38.3,
+    "n": 281,
+    "R": null,
+    "lo": null,
+    "hi": null
+   },
+   {
+    "period": "Jan 2024 to Dec 2026",
+    "ann": 30.8,
+    "sharpe": 1.0,
+    "dd": -30.2,
+    "n": 226,
+    "R": null,
+    "lo": null,
+    "hi": null
+   }
+  ]
+ },
+ "a-s4": {
+  "note": "Played through this same engine on hourly prices of 10 large coins that still exist today (BTC, ETH, BNB, XRP, ADA, TRX, DOGE, ZEC, BCH, SOL). That choice flatters every result. Assumed: today's fees, slippage by volume, funding of 0.01% every 8 hours paid by longs.",
+  "rows": [
+   {
+    "period": "Jun 2018 to Dec 2023",
+    "ann": 91.9,
+    "sharpe": 1.32,
+    "dd": -58.6,
+    "n": 140,
+    "R": null,
+    "lo": null,
+    "hi": null
+   },
+   {
+    "period": "Jan 2024 to Dec 2026",
+    "ann": 26.3,
+    "sharpe": 0.71,
+    "dd": -55.4,
+    "n": 102,
+    "R": null,
+    "lo": null,
+    "hi": null
+   }
+  ]
+ },
+ "hold-btc": {
+  "note": "Played through this same engine on hourly prices of 10 large coins that still exist today (BTC, ETH, BNB, XRP, ADA, TRX, DOGE, ZEC, BCH, SOL). That choice flatters every result. Assumed: today's fees, slippage by volume, funding of 0.01% every 8 hours paid by longs.",
+  "rows": [
+   {
+    "period": "Jun 2018 to Dec 2023",
+    "ann": 36.1,
+    "sharpe": 0.8,
+    "dd": -76.6,
+    "n": 0,
+    "R": null,
+    "lo": null,
+    "hi": null
+   },
+   {
+    "period": "Jan 2024 to Dec 2026",
+    "ann": 3.7,
+    "sharpe": 0.32,
+    "dd": -65.4,
+    "n": 0,
+    "R": null,
+    "lo": null,
+    "hi": null
+   }
+  ]
+ },
+ "pairs": {
+  "note": "Played through this same engine on hourly prices of 10 large coins that still exist today (BTC, ETH, BNB, XRP, ADA, TRX, DOGE, ZEC, BCH, SOL). That choice flatters every result. Assumed: today's fees, slippage by volume, funding of 0.01% every 8 hours paid by longs.",
+  "rows": [
+   {
+    "period": "Jun 2018 to Dec 2023",
+    "ann": -2.2,
+    "sharpe": -0.47,
+    "dd": -17.0,
+    "n": 68,
+    "R": null,
+    "lo": null,
+    "hi": null
+   },
+   {
+    "period": "Jan 2024 to Dec 2026",
+    "ann": -0.2,
+    "sharpe": -0.11,
+    "dd": -4.2,
+    "n": 24,
+    "R": null,
+    "lo": null,
+    "hi": null
+   }
+  ]
+ },
+ "kk-1d": {
+  "note": "Played through this same engine on hourly prices of 10 large coins that still exist today (BTC, ETH, BNB, XRP, ADA, TRX, DOGE, ZEC, BCH, SOL). That choice flatters every result. Assumed: today's fees, slippage by volume, funding of 0.01% every 8 hours paid by longs.",
+  "rows": [
+   {
+    "period": "Jun 2018 to Dec 2023",
+    "ann": 15.1,
+    "sharpe": 1.17,
+    "dd": -14.4,
+    "n": 238,
+    "R": 0.7,
+    "lo": 0.26,
+    "hi": 1.15
+   },
+   {
+    "period": "Jan 2024 to Dec 2026",
+    "ann": 10.6,
+    "sharpe": 0.79,
+    "dd": -15.6,
+    "n": 86,
+    "R": 0.87,
+    "lo": -0.78,
+    "hi": 2.51
+   }
+  ]
+ },
+ "s1-v21": {
+  "note": "Played through this same engine on hourly prices of 10 large coins that still exist today (BTC, ETH, BNB, XRP, ADA, TRX, DOGE, ZEC, BCH, SOL). That choice flatters every result. Assumed: today's fees, slippage by volume, funding of 0.01% every 8 hours paid by longs.",
+  "rows": [
+   {
+    "period": "Jun 2018 to Dec 2023",
+    "ann": 20.0,
+    "sharpe": 1.65,
+    "dd": -8.2,
+    "n": 153,
+    "R": 1.39,
+    "lo": 0.69,
+    "hi": 2.1
+   },
+   {
+    "period": "Jan 2024 to Dec 2026",
+    "ann": 22.3,
+    "sharpe": 1.54,
+    "dd": -12.2,
+    "n": 99,
+    "R": 1.36,
+    "lo": -0.1,
+    "hi": 2.83
+   }
+  ]
+ },
+ "s1-v10": {
+  "note": "Played through this same engine on hourly prices of 10 large coins that still exist today (BTC, ETH, BNB, XRP, ADA, TRX, DOGE, ZEC, BCH, SOL). That choice flatters every result. Assumed: today's fees, slippage by volume, funding of 0.01% every 8 hours paid by longs.",
+  "rows": [
+   {
+    "period": "Jun 2018 to Dec 2023",
+    "ann": 8.2,
+    "sharpe": 1.31,
+    "dd": -3.6,
+    "n": 65,
+    "R": 1.39,
+    "lo": 0.49,
+    "hi": 2.3
+   },
+   {
+    "period": "Jan 2024 to Dec 2026",
+    "ann": 3.3,
+    "sharpe": 0.83,
+    "dd": -5.4,
+    "n": 37,
+    "R": 0.57,
+    "lo": -0.23,
+    "hi": 1.36
+   }
+  ]
+ },
+ "random": {
+  "note": "Played through this same engine on hourly prices of 10 large coins that still exist today (BTC, ETH, BNB, XRP, ADA, TRX, DOGE, ZEC, BCH, SOL). That choice flatters every result. Assumed: today's fees, slippage by volume, funding of 0.01% every 8 hours paid by longs.",
+  "rows": [
+   {
+    "period": "Jun 2018 to Dec 2023",
+    "ann": 3.2,
+    "sharpe": 0.6,
+    "dd": -6.4,
+    "n": 611,
+    "R": 0.06,
+    "lo": -0.03,
+    "hi": 0.15
+   },
+   {
+    "period": "Jan 2024 to Dec 2026",
+    "ann": 1.1,
+    "sharpe": 0.21,
+    "dd": -9.8,
+    "n": 340,
+    "R": 0.02,
+    "lo": -0.1,
+    "hi": 0.14
+   }
+  ]
+ },
+ "c-shock": {
+  "note": "Played through this same engine on hourly prices of 10 large coins that still exist today (BTC, ETH, BNB, XRP, ADA, TRX, DOGE, ZEC, BCH, SOL). That choice flatters every result. Assumed: today's fees, slippage by volume, funding of 0.01% every 8 hours paid by longs. The numbers were chosen on the first period; the second was only looked at afterwards.",
+  "rows": [
+   {
+    "period": "Jun 2018 to Dec 2023",
+    "ann": 24.0,
+    "sharpe": 0.77,
+    "dd": -29.9,
+    "n": 587,
+    "R": 0.27,
+    "lo": 0.04,
+    "hi": 0.49
+   },
+   {
+    "period": "Jan 2024 to Dec 2026",
+    "ann": 31.9,
+    "sharpe": 0.93,
+    "dd": -30.4,
+    "n": 368,
+    "R": 0.36,
+    "lo": 0.05,
+    "hi": 0.66
+   }
+  ]
+ },
+ "three-engines": {
+  "note": "Played through this same engine on real Binance futures prices, October 2020 to October 2026: 5-minute price path, real funding, today's fees, slippage by volume, a fresh account every half-year. The half-years are grouped by what Bitcoin did (four each); the largest fall is the worst inside one half-year. Weaknesses: the edge has shrunk, 2025 and 2026 are far below 2021 to 2024. 2022 was a losing year; expect about one losing year in seven or eight. Holding BTC made more money; the advantage is smaller falls. The 30 coins are coins that survived, which flatters: with the 30 most traded coins of each month the same rules made +55%, +5% and +12% over these two-year blocks instead of +80%, +10% and +13%. The first exam was not perfectly clean: these are known types of idea and known coins. The 20% stop of the dip part is checked at each hourly close, not held at the exchange. The last row is an older period: spot prices stand in for futures, funding is 0.01% every 8 hours, and the coins are the 30 most traded of each month.",
+  "rows": [
+   {
+    "period": "2 years with BTC rising",
+    "ann": 34.2,
+    "sharpe": 2.83,
+    "dd": -7.6,
+    "n": 1127,
+    "R": null,
+    "lo": null,
+    "hi": null
+   },
+   {
+    "period": "2 years with BTC falling",
+    "ann": 4.7,
+    "sharpe": 0.76,
+    "dd": -5.3,
+    "n": 1302,
+    "R": null,
+    "lo": null,
+    "hi": null
+   },
+   {
+    "period": "2 years with BTC sideways",
+    "ann": 6.2,
+    "sharpe": 0.94,
+    "dd": -4.6,
+    "n": 1558,
+    "R": null,
+    "lo": null,
+    "hi": null
+   },
+   {
+    "period": "Jan 2018 to Sep 2020",
+    "ann": 12.8,
+    "sharpe": 1.45,
+    "dd": -7.5,
+    "n": 1467,
+    "R": null,
+    "lo": null,
+    "hi": null
+   }
+  ]
+ },
+ "dip-uptrend": {
+  "note": "Played through this same engine on real Binance futures prices, October 2020 to October 2026: 5-minute price path, real funding, today's fees, slippage by volume, a fresh account every half-year. The half-years are grouped by what Bitcoin did (four each); the largest fall is the worst inside one half-year. The range is widened because coins fall together, so trades in the same week count as one. Weaknesses: on the 14 large coins alone the dip earned only about +0.2% per trade in 2025 and 2026, which is why the list has 30 coins. The edge has shrunk since 2024. The 30 coins are coins that survived: with the 30 most traded coins of each month the average trade was +0.10R instead of +0.11R. About 200 trades a year are too few to prove an edge: after 200 trades the average is still uncertain by almost 4 percentage points either way. The last row is an older period: spot prices stand in for futures, funding is 0.01% every 8 hours, and the coins are the 30 most traded of each month.",
+  "rows": [
+   {
+    "period": "2 years with BTC rising",
+    "ann": 51.5,
+    "sharpe": 2.13,
+    "dd": -13.6,
+    "n": 673,
+    "R": 0.18,
+    "lo": 0.07,
+    "hi": 0.29
+   },
+   {
+    "period": "2 years with BTC falling",
+    "ann": 7.2,
+    "sharpe": 0.56,
+    "dd": -11.8,
+    "n": 295,
+    "R": 0.07,
+    "lo": -0.09,
+    "hi": 0.23
+   },
+   {
+    "period": "2 years with BTC sideways",
+    "ann": 5.6,
+    "sharpe": 0.78,
+    "dd": -7.7,
+    "n": 428,
+    "R": 0.04,
+    "lo": -0.02,
+    "hi": 0.1
+   },
+   {
+    "period": "Jan 2018 to Sep 2020",
+    "ann": 2.4,
+    "sharpe": 0.23,
+    "dd": -26.5,
+    "n": 441,
+    "R": 0.05,
+    "lo": -0.04,
+    "hi": 0.14
+   }
+  ]
+ },
+ "dip-control": {
+  "note": "Played through this same engine on real Binance futures prices, October 2020 to October 2026: 5-minute price path, real funding, today's fees, slippage by volume, a fresh account every half-year. The half-years are grouped by what Bitcoin did (four each); the largest fall is the worst inside one half-year. The same trade as the dip account, opened at a random hour of the same uptrend. The dip has to beat it. This is one random draw; another draw would differ by a point or more in some years. The range is widened because coins fall together. The last row is an older period: spot prices stand in for futures, funding is 0.01% every 8 hours, and the coins are the 30 most traded of each month.",
+  "rows": [
+   {
+    "period": "2 years with BTC rising",
+    "ann": 17.2,
+    "sharpe": 1.38,
+    "dd": -7.8,
+    "n": 644,
+    "R": 0.06,
+    "lo": -0.02,
+    "hi": 0.14
+   },
+   {
+    "period": "2 years with BTC falling",
+    "ann": -0.4,
+    "sharpe": -0.02,
+    "dd": -8.4,
+    "n": 260,
+    "R": -0.01,
+    "lo": -0.11,
+    "hi": 0.09
+   },
+   {
+    "period": "2 years with BTC sideways",
+    "ann": -5.5,
+    "sharpe": -0.96,
+    "dd": -9.3,
+    "n": 468,
+    "R": -0.04,
+    "lo": -0.07,
+    "hi": 0.0
+   },
+   {
+    "period": "Jan 2018 to Sep 2020",
+    "ann": -2.2,
+    "sharpe": -0.13,
+    "dd": -27.6,
+    "n": 470,
+    "R": 0.04,
+    "lo": -0.02,
+    "hi": 0.11
+   }
+  ]
+ }
+}

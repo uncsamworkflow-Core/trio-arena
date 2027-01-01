@@ -1,0 +1,7 @@
+{
+  "port": 8020,
+  "data_folder": "var",
+  "paper_account_usdt": 10000,
+  "open_browser": true,
+  "hold_coins": ["BTC", "ETH", "SOL", "BNB", "XRP"]
+}
